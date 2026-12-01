@@ -1,0 +1,10 @@
+$kind: http-request
+name: Get Customers With Invalid Token
+description: Test customers API with an invalid authorization token
+url: http://localhost:3000/api/users/customers
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "invalid12345"
+order: 3000

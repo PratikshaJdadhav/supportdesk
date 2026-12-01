@@ -3,3 +3,72 @@ variables:
   - key: json_web_token_0dye
     secret: true
     disabled: false
+  - key: json_web_token_18xo
+    secret: true
+    disabled: false
+  - key: json_web_token_0jcd
+    secret: true
+    disabled: false
+  - key: json_web_token_15qh
+    secret: true
+    disabled: false
+  - key: json_web_token_0rbk
+    secret: true
+    disabled: false
+  - key: json_web_token_0vtc
+    secret: true
+    disabled: false
+  - key: json_web_token_0v2e
+    secret: true
+    disabled: false
+  - key: json_web_token_0hc0
+    secret: true
+    disabled: false
+  - key: json_web_token_00hh
+    secret: true
+    disabled: false
+  - key: json_web_token_0pe2
+    secret: true
+    disabled: false
+  - key: json_web_token_0qee
+    secret: true
+    disabled: false
+  - key: json_web_token_07hc
+    secret: true
+    disabled: false
+  - key: json_web_token_0hyp
+    secret: true
+    disabled: false
+  - key: json_web_token_04wj
+    secret: true
+    disabled: false
+  - key: json_web_token_0nhq
+    secret: true
+    disabled: false
+  - key: json_web_token_0jrc
+    secret: true
+    disabled: false
+  - key: json_web_token_184j
+    secret: true
+    disabled: false
+  - key: json_web_token_13md
+    secret: true
+    disabled: false
+  - key: json_web_token_0dld
+    secret: true
+    disabled: false
+  - key: json_web_token_09wh
+    secret: true
+    disabled: false
+  - key: json_web_token_065z
+    secret: true
+    disabled: false
+  - key: json_web_token_0gr5
+    secret: true
+    disabled: false
+  - key: json_web_token_0r36
+    secret: true
+    disabled: false
+  - key: json_web_token_1ai5
+    secret: true
+    disabled: false

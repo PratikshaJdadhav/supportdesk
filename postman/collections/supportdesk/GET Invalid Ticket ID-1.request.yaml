@@ -1,6 +1,6 @@
 $kind: http-request
 name: GET Invalid Ticket ID
 description: ""
-url: http://localhost:3000/api/tickets/9999
+url: POST Empty Body
 method: GET
 order: 11000

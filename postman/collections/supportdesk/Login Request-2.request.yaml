@@ -7,9 +7,11 @@ body:
   type: json
   content: "{\r
 
-    \  \"email\": \"pratiksha.test@gmail.com\",\r
+    \  \"email\": \"pratikshajadhav7875@gmail.com\",\r
 
-    \  \"password\": \"Wrong@123\"\r
+    \  \"password\": \"prat1234\"\r
 
     }"
-order: 26000
+auth:
+  type: bearer
+order: 60000

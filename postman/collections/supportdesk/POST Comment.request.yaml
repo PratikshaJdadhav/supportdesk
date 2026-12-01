@@ -10,4 +10,6 @@ body:
     \  \"password\": \"Test@12345\"\r
 
     }"
+auth:
+  type: bearer
 order: 33000

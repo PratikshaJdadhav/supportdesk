@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:3000/api/ai
+method: POST
+order: 40000
