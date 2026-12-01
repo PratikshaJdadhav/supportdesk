@@ -1,0 +1,21 @@
+$kind: http-request
+name: Login Request
+description: ""
+url: http://localhost:3000/api/tickets?search=login
+method: GET
+queryParams:
+  search: login
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"pratiksha.test@gmail.com\",\r
+
+    \  \"password\": \"Test@12345\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 22000

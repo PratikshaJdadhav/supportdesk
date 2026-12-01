@@ -1,0 +1,38 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/auth/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"pratiksha.new@gmail.com\",\r
+
+    \  \"password\": \"Test@12345\"\r
+
+    }"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.json();\r
+
+      \r
+
+      const token = response.data?.token || response.token;\r
+
+      \r
+
+      if (token) {\r
+
+      \    pm.environment.set(\"token\", token);\r
+
+      \    console.log(\"Token saved successfully\");\r
+
+      } else {\r
+
+      \    console.log(\"Token not found in response\");\r
+
+      }"
+    language: text/javascript
+order: 36000
