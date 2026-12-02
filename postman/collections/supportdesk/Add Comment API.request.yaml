@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/tickets/55/comments
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"ticketId\": 55,\r
+
+    \  \"message\": \"Testing comment API using Postman\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0jrc}}"
+order: 52000

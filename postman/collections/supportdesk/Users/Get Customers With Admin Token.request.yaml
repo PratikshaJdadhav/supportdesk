@@ -1,0 +1,11 @@
+
+$kind: http-request
+name: Get Customers With Admin Token
+description: Get customers list using admin token
+url: http://localhost:3000/api/users/customers
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0dld}}"
+order: 6000
