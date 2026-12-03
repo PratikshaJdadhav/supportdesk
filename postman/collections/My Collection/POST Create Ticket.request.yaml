@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://localhost:3000/api/tickets
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Laptop Issue\",\r
+
+    \  \"description\": \"Laptop is not starting\",\r
+
+    \  \"category\": \"technical\",\r
+
+    \  \"priority\": \"P2\",\r
+
+    \  \"createdById\": \"cmw8x0jmm0004qssyywfoxp0x\"\r
+
+    }"
+examples: ./.resources/POST Create Ticket.resources/examples
+order: 7000

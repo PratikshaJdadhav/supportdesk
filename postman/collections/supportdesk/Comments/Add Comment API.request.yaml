@@ -4,7 +4,7 @@ url: http://localhost:3000/api/tickets/55/comments
 method: POST
 body:
   type: json
-  content: "{\"message\":\"Testing comment API using Postman\"}"
+  content: '{"message":"Testing comment API using Postman"}'
 auth:
   type: bearer
   credentials:

@@ -3,13 +3,11 @@ url: http://localhost:3000/api/tickets
 method: GET
 scripts:
   - type: afterResponse
-    code: "pm.test(\"Status code is successful\", function () {\r
+    code: "pm.test(\"Status code is 401\", function () {\r
 
-      \    pm.expect(pm.response.code).to.be.oneOf([200, 204]);\r
+      \    pm.response.to.have.status(401);\r
 
       });\r
-
-      \r
 
       pm.test(\"Response time is less than 2 seconds\", function () {\r
 

@@ -1,0 +1,50 @@
+$kind: http-example
+request:
+  url: http://localhost:3000/api/tickets
+  method: GET
+  body:
+    type: json
+    content: "{\r
+
+      \  \"title\": \"Laptop Issue\",\r
+
+      \  \"description\": \"Laptop is not starting\",\r
+
+      \  \"category\": \"technical\",\r
+
+      \  \"priority\": \"P2\",\r
+
+      \  \"createdById\": \"cmw8x0jmm0004qssyywfoxp0x\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "229"
+    ETag: W/"e5-025cxkqr0WFQcqsL+VeS3BjZHlw"
+    Date: Thu, 12 Nov 2026 01:41:08 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "data": [
+          {
+            "id": 1,
+            "title": "Laptop Issue",
+            "description": "Laptop is not starting",
+            "status": "OPEN",
+            "priority": "HIGH",
+            "userId": 1,
+            "createdAt": "2026-11-12T01:40:03.061Z",
+            "updatedAt": "2026-11-12T01:40:03.061Z"
+          }
+        ],
+        "error": null,
+        "meta": null
+      }
+order: 1000

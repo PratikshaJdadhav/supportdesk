@@ -1,0 +1,18 @@
+{
+  "$kind": "http-request",
+  "name": "Customer Create Ticket with Missing Title",
+  "description": "Test ticket creation without title",
+  "url": "http://localhost:3000/api/tickets",
+  "method": "POST",
+  "body": {
+    "type": "json",
+    "content": "{\r\n  \"description\": \"Testing ticket without title\",\r\n  \"priority\": \"HIGH\"\r\n}"
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "token": "{{json_web_token_1ai5}}"
+    }
+  },
+  "order": 10000
+}

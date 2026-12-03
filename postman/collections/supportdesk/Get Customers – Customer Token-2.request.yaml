@@ -1,0 +1,50 @@
+$kind: http-request
+name: Get Customers – Customer Token
+description: ""
+url: http://localhost:3000/api/users/customers
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_13md}}"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 401\", function () {\r
+
+      \    pm.response.to.have.status(401);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response time less than 2000ms\", function () {\r
+
+      \    pm.expect(pm.response.responseTime).to.be.below(2000);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response body is not empty\", function () {\r
+
+      \    pm.response.to.not.be.empty;\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Content-Type header exists\", function () {\r
+
+      \    pm.expect(pm.response.headers.has(\"Content-Type\")).to.eql(true);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response contains error message\", function () {\r
+
+      \    pm.expect(pm.response.text().toLowerCase()).to.include(\"error\");\r
+
+      });"
+    language: text/javascript
+order: 61000

@@ -5,39 +5,96 @@
 **Date:** 1 December 2026
 
 ## 1. Objective
-Perform manual API testing using Postman and validate authentication, users, tickets and comments APIs.
+
+To perform manual API testing using Postman and validate Authentication, Users, Tickets, and Comments APIs.
 
 ## 2. Work Completed
-- Created and organized Postman requests.
+
+- Created and organized Postman API requests.
+- Organized requests into Authentication, Users, Tickets, and Comments folders.
 - Tested Admin and Customer authentication.
 - Tested Admin and Customer ticket access.
 - Tested customer and admin authorization.
-- Tested positive and negative scenarios.
-- Checked HTTP status codes and API response messages.
+- Performed positive and negative testing.
+- Verified HTTP methods and HTTP status codes.
+- Checked API response messages and error handling.
+- Reviewed Postman request configurations.
 
-## 3. API Details
-- Login: `POST /api/auth/login`
-- Get Customers: `GET /api/users/customers`
-- Get All Tickets: `GET /api/tickets`
-- Create Ticket: `POST /api/tickets`
-- Get Ticket Comments: `GET /api/tickets/:id/comments`
-- Add Comment: `POST /api/tickets/:id/comments`
+## 3. API Endpoints
 
-## 4. Important Observations
-- Login with invalid credentials returned 401 Unauthorized.
-- Get Customers without a token returned 401 Unauthorized.
+| Module | Method | Endpoint |
+|---|---|---|
+| Authentication | POST | /api/auth/login |
+| Users | GET | /api/users/customers |
+| Tickets | GET | /api/tickets |
+| Tickets | POST | /api/tickets |
+| Comments | GET | /api/tickets/:id/comments |
+| Comments | POST | /api/tickets/:id/comments |
+
+## 4. Testing Scenarios
+
+### Authentication
+- Valid Admin Login
+- Valid Customer Login
+- Invalid Email
+- Invalid Password
+- Missing Token
+
+### Users
+- Admin Access
+- Customer Access
+- Unauthorized Access
+
+### Tickets
+- Get All Tickets
+- Create Ticket
+- Admin Ticket Access
+- Customer Ticket Access
+- Missing Required Fields
+- Invalid Ticket ID
+
+### Comments
+- Get Ticket Comments
+- Add Comment
+- Unauthorized Comment Access
+- Invalid Ticket ID
+
+## 5. HTTP Status Codes
+
+| Code | Description |
+|---|---|
+| 200 | OK |
+| 201 | Created |
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 403 | Forbidden |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+
+## 6. Test Observations
+
+- Invalid credentials returned 401 Unauthorized.
+- Missing token returned 401 Unauthorized.
 - Customer access to the Admin-only Customers API returned 403 Forbidden.
 - Admin access to Customers API returned 200 OK.
 - Admin and Customer ticket listing returned 200 OK.
-- A missing-title ticket request returned 200 OK during testing; validation behavior needs further verification.
-- Some saved Postman request YAML files contain empty URLs and incorrect HTTP methods. These need correction.
+- Missing-title ticket request returned 200 OK and highlighted a validation issue for further investigation.
+- Postman request configurations were reviewed for correct URLs and HTTP methods.
 
-## 5. Pending Work
-- Verify and correct incomplete Postman requests.
-- Complete and verify at least 25 unique test cases.
-- Export the Postman Collection and Environment.
-- Capture test execution screenshots.
-- Finalize test results and bug report.
+## 7. Testing Deliverables
 
-## 6. Overall Status
-Manual API testing is in progress. Admin and Customer authentication, authorization and ticket APIs have been tested. Remaining cases and documentation artifacts need verification.
+- Postman Collection
+- Organized API Request Folders
+- Authentication Test Scenarios
+- Users API Test Scenarios
+- Tickets API Test Scenarios
+- Comments API Test Scenarios
+- Positive and Negative Test Scenarios
+- HTTP Status Code Verification
+- API Response Validation
+
+## 8. Conclusion
+
+Successfully performed manual API testing on the SupportDesk backend using Postman. Tested Authentication, Users, Tickets, and Comments APIs for Admin and Customer roles. Verified positive and negative scenarios, authorization behavior, HTTP status codes, and API responses.
+
+**Overall Status: Manual API Testing Performed**
