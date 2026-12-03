@@ -1,0 +1,802 @@
+{
+  "info": {
+    "name": "SupportDesk",
+    "schema": "https://getpostman.com"
+  },
+  "item": [
+    {
+      "name": "Add Comment API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/55/comments",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"ticketId\\\": 55,\\r\\n  \\\"message\\\": \\\"Testing comment API using Postman\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Add Comment API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/55/comments",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"ticketId\\\": 55,\\r\\n  \\\"message\\\": \\\"Testing comment API using Postman\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Admin Login With Missing Email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "adminlogin",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratikshajadhav7875@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "AI Ticket Categorization",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer "
+          }
+        ],
+        "url": "http://localhost:3000/api/ai/tickets/5/classify",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n    \\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "AI Ticket Categorization",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer "
+          }
+        ],
+        "url": "http://localhost:3000/api/ai/tickets/5/classify",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n    \\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Admin Login With Invalid Email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"email\\\": \\\"invalid-email\\\",\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Admin Login With Missing Email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Customer Login with Empty Email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"email\\\": \\\"\\\",\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Customer Login with Wrong Password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"email\\\": \\\"customer@example.com\\\",\\r\\n  \\\"password\\\": \\\"wrong123\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Invalid Email Format",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"email\\\": \\\"invalid-email\\\",\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Login With Missing Email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"password\\\": \\\"wrong123\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Login API",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratikshajadhav7875@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Login with Missing Password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"email\\\": \\\"customer@example.com\\\"\\r\\n}\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bearer Token",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": ""
+      }
+    },
+    {
+      "name": "Check Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":\"json\",\"content\":\"\"}"
+        }
+      }
+    },
+    {
+      "name": "Check Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":\"json\",\"content\":\"\"}"
+        }
+      }
+    },
+    {
+      "name": "Check Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    },
+    {
+      "name": "Comments",
+      "item": [
+        {
+          "name": "Add Comment API",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets/55/comments",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\\"message\\\":\\\"Testing comment API using Postman\\\"}\""
+            }
+          }
+        },
+        {
+          "name": "Get Ticket Comments API",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets/55/comments"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CUSTOMERTOCKEN",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratiksha.new@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Test@12345\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Get All Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    },
+    {
+      "name": "Get All Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    },
+    {
+      "name": "Get All Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    },
+    {
+      "name": "GET ALL TICKT USE ADMIN",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    },
+    {
+      "name": "Get Customers With Admin Token",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/users/customers"
+      }
+    },
+    {
+      "name": "Get Customers – Customer Token",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/users/customers"
+      }
+    },
+    {
+      "name": "Get Customers – Customer Token",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/users/customers"
+      }
+    },
+    {
+      "name": "Get Deleted Ticket",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/1"
+      }
+    },
+    {
+      "name": "Get Deleted Ticket",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/1"
+      }
+    },
+    {
+      "name": "GET Invalid Ticket ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "POST Empty Body"
+      }
+    },
+    {
+      "name": "GET Invalid Ticket ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": ""
+      }
+    },
+    {
+      "name": "Get Single Ticket",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/1"
+      }
+    },
+    {
+      "name": "Get Single Ticket",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/1"
+      }
+    },
+    {
+      "name": "Get Single Ticket",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/1"
+      }
+    },
+    {
+      "name": "Get Ticket By ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/56",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":\"json\",\"content\":\"\"}"
+        }
+      }
+    },
+    {
+      "name": "Get Ticket Comments API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/55/comments"
+      }
+    },
+    {
+      "name": "GET Unknown API Route",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/unknown"
+      }
+    },
+    {
+      "name": "GET Unknown API Route",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/unknown"
+      }
+    },
+    {
+      "name": "getemployee",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/ai"
+      }
+    },
+    {
+      "name": "Health Check API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/health"
+      }
+    },
+    {
+      "name": "Health Check API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/health"
+      }
+    },
+    {
+      "name": "HTTP Reques",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/agent-only",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratiksha.test@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Wrong@123\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "http://localhost:3000/health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/health"
+      }
+    },
+    {
+      "name": "Login API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratikshajadhav7875@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Login API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"agent.test@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Agent@123\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Login Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets?search=login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratiksha.test@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Test@12345\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Login Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratikshajadhav7875@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"prat1234\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Login Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/agent-only"
+      }
+    },
+    {
+      "name": "mainlogintoken",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratiksha.new@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Test@12345\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "New HTTP Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/ai/tickets/1/classify",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "New HTTP Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"name\\\": \\\"Pratiksha\\\",\\r\\n  \\\"email\\\": \\\"pratiksha.test@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Test@12345\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "OPTIONS API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    },
+    {
+      "name": "OPTIONS API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    },
+    {
+      "name": "Pagination Test",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": ""
+      }
+    },
+    {
+      "name": "POST Comment",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets/1/comments",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"email\\\": \\\"pratiksha.new@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Test@12345\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "POST Empty Body",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":\"json\",\"content\":\"\"}"
+        }
+      }
+    },
+    {
+      "name": "POST Empty Body",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":\"json\",\"content\":\"\"}"
+        }
+      }
+    },
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "\"{\\r\\n  \\\"name\\\": \\\"Pratiksha Test\\\",\\r\\n  \\\"email\\\": \\\"pratiksha.new@gmail.com\\\",\\r\\n  \\\"password\\\": \\\"Test@12345\\\"\\r\\n}\""
+        }
+      }
+    },
+    {
+      "name": "Suggest Reply API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://localhost:3000/api/ai/tickets/5/suggest-reply"
+      }
+    },
+    {
+      "name": "Suggest Reply API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/ai/tickets/5/suggest-reply"
+      }
+    },
+    {
+      "name": "Tickets",
+      "item": [
+        {
+          "name": "Create Ticket",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"title\\\": \\\"Postman Test Ticket\\\",\\r\\n  \\\"description\\\": \\\"Testing ticket creation\\\",\\r\\n  \\\"priority\\\": \\\"HIGH\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Customer Create Ticket with Missing Title",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"description\\\": \\\"Testing ticket without title\\\",\\r\\n  \\\"priority\\\": \\\"HIGH\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Delete Ticket API",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets/56"
+          }
+        },
+        {
+          "name": "Get All Tickets API",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets"
+          }
+        },
+        {
+          "name": "Get All Tickets Using Admin",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets"
+          }
+        },
+        {
+          "name": "Get Ticket By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets/56"
+          }
+        },
+        {
+          "name": "Update Ticket API",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets/57",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"title\\\": \\\"Updated Postman Ticket\\\",\\r\\n  \\\"description\\\": \\\"Testing PUT request\\\",\\r\\n  \\\"priority\\\": \\\"HIGH\\\",\\r\\n  \\\"status\\\": \\\"IN_PROGRESS\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Update Ticket Status API",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets/56",
+            "body": {
+              "mode": "raw",
+              "raw": "\"{\\r\\n  \\\"status\\\": \\\"IN_PROGRESS\\\"\\r\\n}\""
+            }
+          }
+        },
+        {
+          "name": "Customer Get All Tickets",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/tickets"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Admin Token Without Authorization Header",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/users/customers"
+          }
+        },
+        {
+          "name": "Get Customers API",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/users/customers"
+          }
+        },
+        {
+          "name": "Get Customers With Admin Token",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/users/customers"
+          }
+        },
+        {
+          "name": "Get Customers With Invalid Token",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/users/customers"
+          }
+        },
+        {
+          "name": "Get Customers With Customer Token",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/users/customers"
+          }
+        },
+        {
+          "name": "Get Customers Without Token",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:3000/api/users/customers"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ustomer Get All Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/tickets"
+      }
+    }
+  ]
+}

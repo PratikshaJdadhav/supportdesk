@@ -1,0 +1,33 @@
+$kind: http-example
+request:
+  url: https://jsonplaceholder.typicode.com/posts/1
+  method: DELETE
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    :status: "200"
+    date: Thu, 12 Nov 2026 01:34:09 GMT
+    content-type: application/json; charset=utf-8
+    content-length: "2"
+    access-control-allow-credentials: "true"
+    cache-control: no-cache
+    etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+    expires: "-1"
+    pragma: no-cache
+    vary: Origin, Accept-Encoding
+    x-content-type-options: nosniff
+    x-powered-by: Express
+    x-ratelimit-limit: "3600000"
+    x-ratelimit-remaining: "3599999"
+    x-ratelimit-reset: "1794448819"
+    cf-cache-status: DYNAMIC
+    nel: '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+    report-to: '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=q5b5A6vztzluY9KuudrVWbP4XSWn%2FBlzLxTxKwWQoa6Z9Zr2POjlqVr%2FYB3rjlTqYJYRkMEN1PuBbuxusCuJB72yKftGp4pXbKpcExKfBMEg4qkl4Qblo%2BbLQdSBbm06TazFO3LtxDdrHp%2F9fS5FFz9iwrMv90ZjM3Ml"}]}'
+    server: cloudflare
+    cf-ray: a591caeb08de5ffa-SIN
+    alt-svc: h3=":443"; ma=86400
+  body:
+    type: json
+    content: "{}"
+order: 1000

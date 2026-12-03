@@ -1,0 +1,13 @@
+{
+  "$kind": "http-request",
+  "description": "",
+  "url": "http://localhost:3000/api/tickets/55/comments",
+  "method": "GET",
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "token": "{{json_web_token_0nhq}}"
+    }
+  },
+  "order": 51000
+}

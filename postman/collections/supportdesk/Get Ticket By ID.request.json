@@ -1,0 +1,17 @@
+{
+  "$kind": "http-request",
+  "description": "",
+  "url": "http://localhost:3000/api/tickets/56",
+  "method": "GET",
+  "body": {
+    "type": "json",
+    "content": ""
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "token": "{{json_web_token_0hc0}}"
+    }
+  },
+  "order": 50000
+}

@@ -1,0 +1,44 @@
+$kind: http-example
+request:
+  url: http://localhost:3000/api/tickets/1
+  method: PUT
+  body:
+    type: json
+    content: "{\r
+
+      \  \"title\": \"Updated Laptop Issue\",\r
+
+      \  \"description\": \"Laptop is not starting properly\",\r
+
+      \  \"priority\": \"HIGH\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "244"
+    ETag: W/"f4-QJg1gSu3ECGcJXSdd/pDVS+5s5Q"
+    Date: Thu, 12 Nov 2026 01:51:37 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "data": {
+          "id": 1,
+          "title": "Updated Laptop Issue",
+          "description": "Laptop is not starting properly",
+          "status": "OPEN",
+          "priority": "HIGH",
+          "userId": 1,
+          "createdAt": "2026-11-12T01:40:03.061Z",
+          "updatedAt": "2026-11-12T01:51:37.631Z"
+        },
+        "error": null,
+        "meta": null
+      }
+order: 1000

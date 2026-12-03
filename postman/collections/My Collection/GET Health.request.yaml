@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://localhost:3000/health
+method: GET
+examples: ./.resources/GET Health.resources/examples
+order: 5000

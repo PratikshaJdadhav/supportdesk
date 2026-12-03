@@ -1,0 +1,58 @@
+name: SupportDesk CI
+
+on:
+  push:
+    branches:
+      - "feat/**"
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-validate:
+    name: Build and Quality Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            apps/api/package-lock.json
+            apps/web/package-lock.json
+
+      - name: Install root dependencies
+        run: npm ci
+
+      - name: Generate Prisma Client
+        run: npx prisma generate --config prisma7.config.ts
+        env:
+          DATABASE_URL: postgresql://ci:ci@localhost:5432/supportdesk
+
+      - name: Install backend dependencies
+        run: npm ci
+        working-directory: apps/api
+
+      - name: Install frontend dependencies
+        run: npm ci
+        working-directory: apps/web
+
+      - name: Backend build
+        run: npm run build
+        working-directory: apps/api
+
+      - name: Frontend lint
+        run: npm run lint
+        working-directory: apps/web
+
+      - name: Frontend build
+        run: npm run build
+        working-directory: apps/web
