@@ -1,0 +1,62 @@
+$kind: http-request
+name: Create Ticket
+description: Create a ticket with valid details
+url: http://localhost:3000/api/tickets
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Postman Test Ticket\",\r
+
+    \  \"description\": \"Testing ticket creation using Postman\",\r
+
+    \  \"priority\": \"MEDIUM\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code exists\", function () {\r
+
+      \    pm.expect(pm.response.code).to.be.a(\"number\");\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response time less than 2000ms\", function () {\r
+
+      \    pm.expect(pm.response.responseTime).to.be.below(2000);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response body not empty\", function () {\r
+
+      \    pm.response.to.not.be.empty;\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Content-Type header exists\", function () {\r
+
+      \    pm.expect(pm.response.headers.has(\"Content-Type\")).to.eql(true);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response contains data or error\", function () {\r
+
+      \    const body = pm.response.text().toLowerCase();\r
+
+      \    pm.expect(body.includes(\"data\") ||
+      body.includes(\"error\")).to.eql(true);"
+    language: text/javascript
+order: 3000

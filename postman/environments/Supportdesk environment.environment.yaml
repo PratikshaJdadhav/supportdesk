@@ -1,0 +1,6 @@
+name: Supportdesk environment
+values:
+  - key: token
+    secret: true
+  - key: authToken
+    value: ''

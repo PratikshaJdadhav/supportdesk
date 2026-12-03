@@ -1,0 +1,16 @@
+$kind: http-request
+url: https://jsonplaceholder.typicode.com/posts
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Login issue\",\r
+
+    \  \"description\": \"Cannot log in\",\r
+
+    \  \"priority\": \"High\"\r
+
+    }"
+examples: ./.resources/POST data.resources/examples
+order: 3000

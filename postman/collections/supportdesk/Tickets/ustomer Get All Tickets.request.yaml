@@ -1,0 +1,10 @@
+$kind: http-request
+name: Customer Get All Tickets
+description: Get tickets using customer token
+url: http://localhost:3000/api/tickets
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0gr5}}"
+order: 9000

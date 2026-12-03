@@ -1,0 +1,5 @@
+$kind: http-request
+url: ""
+method: GET
+examples: ./.resources/GET All Tickets.resources/examples
+order: 6000

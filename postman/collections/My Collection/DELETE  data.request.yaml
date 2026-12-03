@@ -1,0 +1,5 @@
+$kind: http-request
+url: https://jsonplaceholder.typicode.com/posts/1
+method: DELETE
+examples: ./.resources/DELETE  data.resources/examples
+order: 4000

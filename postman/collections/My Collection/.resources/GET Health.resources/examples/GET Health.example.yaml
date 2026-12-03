@@ -1,0 +1,26 @@
+$kind: http-example
+request:
+  url: http://localhost:3000/health
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "49"
+    ETag: W/"31-aQojVn7HFC9GfzOpABgQb+LH3Wg"
+    Date: Thu, 12 Nov 2026 01:17:12 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "data": {
+          "status": "OK"
+        },
+        "error": null,
+        "meta": null
+      }
+order: 1000
