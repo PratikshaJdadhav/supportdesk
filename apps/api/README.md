@@ -60,3 +60,44 @@ npm run build
 ```
 
 Sample data only; do not use real personal information or secrets.
+
+## Docker Setup
+
+### Build Image
+
+docker build -t supportdesk-api .
+
+### Run Container
+
+docker run -d -p 3000:3000 --name supportdesk-api-container supportdesk-api
+
+### Check Containers
+
+docker ps
+
+### View Logs
+
+docker logs supportdesk-api-container
+
+### Stop Container
+
+docker stop supportdesk-api-container
+
+## Security Notes
+
+- Secrets are not stored in Docker images.
+- .env files are excluded from image builds.
+- Non-root user is used in Dockerfile.
+- Only required ports are exposed.
+
+## CI Compatibility
+
+Build Context: .
+
+Dockerfile Path:
+apps/api/Dockerfile
+
+Runtime Variables:
+PORT
+JWT_SECRET
+OPENAI_API_KEY
