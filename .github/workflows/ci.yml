@@ -56,3 +56,6 @@ jobs:
       - name: Frontend build
         run: npm run build
         working-directory: apps/web
+
+      - name: Docker image build validation
+        run: docker build -t supportdesk-api -f apps/api/Dockerfile .
