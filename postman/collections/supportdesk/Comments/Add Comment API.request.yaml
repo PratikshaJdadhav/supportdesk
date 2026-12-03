@@ -1,0 +1,12 @@
+$kind: http-request
+name: Add Comment API
+url: http://localhost:3000/api/tickets/55/comments
+method: POST
+body:
+  type: json
+  content: '{"message":"Testing comment API using Postman"}'
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0jrc}}"
+order: 2000

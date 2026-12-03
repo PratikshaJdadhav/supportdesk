@@ -1,0 +1,23 @@
+$kind: http-request
+name: Update Ticket API
+description: Update ticket details using PUT
+url: http://localhost:3000/api/tickets/57
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Updated Postman Ticket\",\r
+
+    \  \"description\": \"Testing PUT request\",\r
+
+    \  \"priority\": \"HIGH\",\r
+
+    \  \"status\": \"IN_PROGRESS\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0qee}}"
+order: 4000

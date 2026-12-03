@@ -1,0 +1,13 @@
+{
+  "$kind": "http-request",
+  "url": "http://localhost:3000/api/auth/register",
+  "method": "POST",
+  "body": {
+    "type": "json",
+    "content": "{\r\n  \"name\": \"Pratiksha Test\",\r\n  \"email\": \"pratiksha.new@gmail.com\",\r\n  \"password\": \"Test@12345\"\r\n}"
+  },
+  "auth": {
+    "type": "bearer"
+  },
+  "order": 30000
+}

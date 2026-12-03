@@ -1,0 +1,8 @@
+{
+  "$kind": "http-request",
+  "name": "Admin Token Without Authorization Header",
+  "description": "Test customers API without an authorization header",
+  "url": "http://localhost:3000/api/users/customers",
+  "method": "GET",
+  "order": 8000
+}

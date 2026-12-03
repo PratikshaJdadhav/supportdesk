@@ -1,0 +1,13 @@
+{
+  "$kind": "http-request",
+  "description": "Get paginated tickets list",
+  "url": "http://localhost:3000/api/tickets",
+  "method": "GET",
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "token": "{{json_web_token_0v2e}}"
+    }
+  },
+  "order": 1000
+}

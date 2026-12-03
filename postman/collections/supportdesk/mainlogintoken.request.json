@@ -1,0 +1,23 @@
+{
+  "$kind": "http-request",
+  "url": "http://localhost:3000/api/auth/login",
+  "method": "POST",
+  "body": {
+    "type": "json",
+    "content": "{\r\n  \"email\": \"pratiksha.new@gmail.com\",\r\n  \"password\": \"Test@12345\"\r\n}"
+  },
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "token": "{{token}}"
+    }
+  },
+  "scripts": [
+    {
+      "type": "afterResponse",
+      "code": "const response = pm.response.json();\r\n\r\nconst token = response.data?.token || response.token;\r\n\r\nif (token) {\r\n    pm.environment.set(\"token\", token);\r\n    console.log(\"Token saved successfully\");\r\n} else {\r\n    console.log(\"Token not found in response\");\r\n}",
+      "language": "text/javascript"
+    }
+  ],
+  "order": 34000
+}
