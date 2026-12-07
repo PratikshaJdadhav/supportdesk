@@ -9,6 +9,7 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "newman-reporter-htmlextra": "^1.23.1",
-    "prisma": "^7.10.1"
+    "prisma": "^7.10.1",
+    "typescript": "^7.0.2"
   }
 }
