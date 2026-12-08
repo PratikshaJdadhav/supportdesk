@@ -1,0 +1,8 @@
+{
+  "$kind": "http-request",
+  "name": "Get Customers Without Token",
+  "description": "Test customers API without authorization token",
+  "url": "http://localhost:3000/api/users/customers",
+  "method": "GET",
+  "order": 2000
+}

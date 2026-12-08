@@ -1,0 +1,52 @@
+$kind: http-example
+request:
+  url: https://jsonplaceholder.typicode.com/posts
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \  \"title\": \"Login issue\",\r
+
+      \  \"description\": \"Cannot log in\",\r
+
+      \  \"priority\": \"High\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    :status: "201"
+    date: Thu, 12 Nov 2026 01:34:25 GMT
+    content-type: application/json; charset=utf-8
+    content-length: "97"
+    location: https://jsonplaceholder.typicode.com/posts/101
+    access-control-allow-credentials: "true"
+    access-control-expose-headers: Location
+    cache-control: no-cache
+    etag: W/"61-mL12rr4Af9gf56LgGIC9RUaHiDk"
+    expires: "-1"
+    pragma: no-cache
+    vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+    x-content-type-options: nosniff
+    x-powered-by: Express
+    x-ratelimit-limit: "3600000"
+    x-ratelimit-remaining: "3599998"
+    x-ratelimit-reset: "1794448819"
+    cf-cache-status: DYNAMIC
+    nel: '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+    report-to: '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tSFPBOcGlo3yyu8dfI6yClKPIiwFwh9fZ4dVR%2FoX1Zrwmhk3jWOfrP6Nuelvn6MyRSbaB5IdidDv4Z6N6OFzKmT%2FRq%2BkCJ4A7yL5bjDaLBJAqC0Vxwy%2BR78%2F%2FFmp%2FL5gkgkE2jDepwY4x5rBzYiVJEbbvMPMVuYoAD7u"}]}'
+    server: cloudflare
+    cf-ray: a591cb52ae945ffa-SIN
+    alt-svc: h3=":443"; ma=86400
+  body:
+    type: json
+    content: |-
+      {
+        "title": "Login issue",
+        "description": "Cannot log in",
+        "priority": "High",
+        "id": 101
+      }
+order: 1000

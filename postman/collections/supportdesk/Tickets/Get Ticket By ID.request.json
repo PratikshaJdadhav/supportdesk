@@ -1,0 +1,14 @@
+{
+  "$kind": "http-request",
+  "name": "Get Ticket By ID",
+  "description": "Get a ticket by its ID",
+  "url": "http://localhost:3000/api/tickets/56",
+  "method": "GET",
+  "auth": {
+    "type": "bearer",
+    "credentials": {
+      "token": "{{json_web_token_0hc0}}"
+    }
+  },
+  "order": 2000
+}

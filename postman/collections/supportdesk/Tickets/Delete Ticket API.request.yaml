@@ -1,0 +1,10 @@
+$kind: http-request
+name: Delete Ticket API
+description: Delete an existing ticket
+url: http://localhost:3000/api/tickets/56
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0hyp}}"
+order: 6000

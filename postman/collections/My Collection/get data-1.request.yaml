@@ -1,0 +1,6 @@
+$kind: http-request
+name: get data
+url: ""
+method: GET
+examples: ./.resources/get data-1.resources/examples
+order: 2000

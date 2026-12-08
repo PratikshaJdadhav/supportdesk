@@ -1,0 +1,49 @@
+$kind: http-request
+description: Get a ticket by its ID
+url: http://localhost:3000/api/tickets/56
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0hc0}}"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code check\", function () {\r
+
+      \    pm.expect(pm.response.code).to.be.a(\"number\");\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response time check\", function () {\r
+
+      \    pm.expect(pm.response.responseTime).to.be.below(2000);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response body exists\", function () {\r
+
+      \    pm.response.to.not.be.empty;\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Content-Type exists\", function () {\r
+
+      \    pm.expect(pm.response.headers.has(\"Content-Type\")).to.eql(true);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response text exists\", function () {\r
+
+      \    pm.expect(pm.response.text().length).to.be.above(0);\r
+
+      });"
+    language: text/javascript
+order: 2000

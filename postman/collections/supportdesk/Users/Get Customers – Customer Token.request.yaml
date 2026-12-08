@@ -1,0 +1,10 @@
+$kind: http-request
+name: Get Customers With Customer Token
+description: Test customers API using customer authorization
+url: http://localhost:3000/api/users/customers
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_13md}}"
+order: 5000
