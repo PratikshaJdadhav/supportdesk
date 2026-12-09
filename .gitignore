@@ -7,3 +7,4 @@ coverage/
 apps/api/samples/tickets.json
 
 /generated/prisma
+supportdesk_backup.dump
