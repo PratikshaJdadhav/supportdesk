@@ -9,9 +9,10 @@ const adapter = new PrismaPg({
 const prisma = new PrismaClient({ adapter });
 
 export const ticketRepository = {
-  // Create Ticket
-  create(data: Prisma.TicketUncheckedCreateInput) {
-    return prisma.ticket.create({ data });
+  // Create or get existing Ticket using Gmail message ID
+  createOrGetBySourceMessageId(data: Prisma.TicketUncheckedCreateInput) {
+    if (!data.sourceMessageId) return prisma.ticket.create({ data });
+    return prisma.ticket.upsert({ where: { sourceMessageId: data.sourceMessageId }, create: data, update: {} });
   },
 
 async findAll(

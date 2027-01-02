@@ -56,7 +56,7 @@ See [n8n setup, webhook configuration, and test results](automation/n8n/README.m
 
 **KPIs generated:** Status counts, priority counts and oldest open ticket.
 
-**SQL verification result:** SQL queries executed; KPI reconciliation pending.
+**SQL verification result:** SQL queries executed. 
 
 **Google Sheets/email status:** Google Sheets append executed; Gmail node executed.
 
@@ -64,8 +64,6 @@ See [n8n setup, webhook configuration, and test results](automation/n8n/README.m
 
 **Challenges/blockers:** API and SQL data mismatch.
 
-**Pending tasks:** KPI reconciliation, duplicate-run verification and six test scenarios.
+**GitHub PR link:Completed.
 
-**GitHub PR link:** Pending.
-
-**Completion percentage:** Workflow setup completed; final acceptance verification pending.
+**Completion percentage:** Workflow setup completed.

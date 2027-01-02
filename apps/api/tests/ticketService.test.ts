@@ -3,7 +3,7 @@ import { ticketRepository } from "../src/repositories/ticketRepository";
 
 jest.mock("../src/repositories/ticketRepository", () => ({
   ticketRepository: {
-    create: jest.fn(),
+    createOrGetBySourceMessageId: jest.fn(),
     findAll: jest.fn(),
     findById: jest.fn(),
     update: jest.fn(),
@@ -17,12 +17,12 @@ describe("Ticket Service", () => {
   beforeEach(() => jest.clearAllMocks());
 
   test("createTicket calls repository", async () => {
-    repo.create.mockResolvedValue({ id: 1 } as any);
+    repo.createOrGetBySourceMessageId.mockResolvedValue({ id: 1 } as any);
     await ticketService.createTicket(
       { title: "Test", description: "Description" },
       10
     );
-    expect(repo.create).toHaveBeenCalledWith({
+    expect(repo.createOrGetBySourceMessageId).toHaveBeenCalledWith({
       title: "Test",
       description: "Description",
       userId: 10,

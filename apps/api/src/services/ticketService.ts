@@ -8,13 +8,17 @@ export const ticketService = {
       title: string;
       description: string;
       priority?: "LOW" | "MEDIUM" | "HIGH";
+      category?: string;
+      sourceMessageId?: string;
     },
     userId: number
   ) {
-    return ticketRepository.create({
+    return ticketRepository.createOrGetBySourceMessageId({
       title: data.title,
       description: data.description,
       ...(data.priority ? { priority: data.priority } : {}),
+      ...(data.category ? { category: data.category } : {}),
+      ...(data.sourceMessageId ? { sourceMessageId: data.sourceMessageId } : {}),
       userId,
     });
   },
