@@ -47,6 +47,7 @@ model Ticket {
   title       String
   description String         @db.Text
   category    String?
+  sourceMessageId String? @unique
   status      TicketStatus   @default(OPEN)
   priority    TicketPriority @default(MEDIUM)
   userId      Int
